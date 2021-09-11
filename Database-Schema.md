@@ -7,6 +7,7 @@
 | fName        | vchar     | Not Null, 50      |
 | lName        | vchar     | Not Null, 50      |
 | email        | vchar     | Not Null, 100, unique     |
+| hashedPassword|vchar     | Not Null, Binary  |
 | profilePhoto | vchar     |                   |
 | hostScore    | int       |                   |
 ***
@@ -55,7 +56,8 @@
 | Column Name | Data Type | Details           |
 |-------------|-----------|-------------------|
 | ID          | Int       | Not Null, Primary |
-| author      | int       | Not Null          |
+| author      | int       | Not Null, ref: userId |          |
+| recipient   | int       | Not Null, ref: userId |        
 | score       | int       | Not Null          |
 | content     | vchar     | Not Null          |
 ***
