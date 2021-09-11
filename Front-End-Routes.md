@@ -18,9 +18,6 @@
 ## "/spots/new"
 * logged in users can host their own bookings.
 
-## "/spots/<<category-name>>
-* sorting feature would enable a narrowing of spots being listed to specified categorical descriptors
-
 ## "/spots/:spotId"
 * Viewing the details of one spot
 
@@ -30,8 +27,14 @@
 ## "/spots/:spotId/new-booking"
 * logged in users can create a new booking for a spot from the spots page. 
 ***
+
 ### Bonus
 
-## "/messages"
+## "/spots/category-name" (BONUS)
+* sorting feature would enable a narrowing of spots being listed to specified categorical descriptors
 
-## "/messages/new-message"
+## "/profile/:id/messages"
+* logged in users could view all of their messages they have.
+
+## "/profile/:id/new-message"
+* users should be able to compose a new message to another user from the recipients profile page.
