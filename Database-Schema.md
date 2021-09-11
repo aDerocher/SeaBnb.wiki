@@ -1,3 +1,5 @@
+## MVP Tables
+***
 ### Users
 | Column Name  | Data Type | Details           |
 |--------------|-----------|-------------------|
@@ -46,7 +48,7 @@
 ***
 
 
-## BONUS
+## Bonus
 ***
 
 ### Messages
