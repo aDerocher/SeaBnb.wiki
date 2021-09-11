@@ -30,7 +30,7 @@
 
 ### Bonus
 
-## "/spots/category-name" (BONUS)
+## "/spots/category-name"
 * sorting feature would enable a narrowing of spots being listed to specified categorical descriptors
 
 ## "/profile/:id/messages"
