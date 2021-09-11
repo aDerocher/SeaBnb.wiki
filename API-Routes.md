@@ -1,6 +1,6 @@
 ###Bookings
 *  Signed in users can make reservations(bookings) on spots
-  * `POST /api/bookings`
+  *`POST /api/bookings`
 * Signed in users can cancel reservations(bookings) that they made
   * `DELETE /api/bookings/:bookingId`
 
