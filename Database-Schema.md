@@ -22,8 +22,8 @@
 | host        | int       | Not Null, ref:userId        |
 | description | vchar     | Not Null          |
 | reviews     | int       | ref: reviewId     |
-| rules       | int       | ref: ruleId       |
-| amenities   | int       | ref: amenityId    |
+| rules       | vchar     | Not Null          |
+| amenities   | vchar     | Not Null          |
 ***
 
 
