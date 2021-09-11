@@ -17,7 +17,7 @@
 | name        | vchar     | Not Null, (50)    |
 | location    | vchar     | Not Null          |
 | price       | int       | Not Null          |
-| host        | int       | ref:userId        |
+| host        | int       | Not Null, ref:userId        |
 | description | vchar     | Not Null          |
 | reviews     | int       | ref: reviewId     |
 | rules       | int       | ref: ruleId       |
@@ -26,17 +26,6 @@
 
 
 ### Bookings
-| Column Name | Data Type | Details              |
-|-------------|-----------|----------------------|
-| ID          | Int       | Not Null             |
-| Guest       | Int       | Not Null, ref:userId |
-| Spot        | Int       | Not Null, ref:spotId |
-| checkIn     | Date      | Not Null             |
-| checkOut    | Date      | Not Null             |
-***
-
-
-### Reviews
 | Column Name | Data Type | Details              |
 |-------------|-----------|----------------------|
 | ID          | Int       | Not Null             |
