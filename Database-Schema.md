@@ -39,19 +39,6 @@
 
 
 ### Reviews
-| Column Name | Data Type | Details           |
-|-------------|-----------|-------------------|
-| ID          | Int       | Not Null, Primary |
-| author      | int       | Not Null          |
-| score       | int       | Not Null          |
-| content     | vchar     | Not Null          |
-***
-
-
-## Bonus
-***
-
-### Messages
 | Column Name | Data Type | Details              |
 |-------------|-----------|----------------------|
 | ID          | Int       | Not Null             |
@@ -59,3 +46,16 @@
 | Spot        | Int       | Not Null, ref:spotId |
 | checkIn     | Date      | Not Null             |
 | checkOut    | Date      | Not Null             |
+
+
+## Bonus
+***
+
+### Messages
+| Column Name | Data Type | Details           |
+|-------------|-----------|-------------------|
+| ID          | Int       | Not Null, Primary |
+| author      | int       | Not Null          |
+| score       | int       | Not Null          |
+| content     | vchar     | Not Null          |
+***
