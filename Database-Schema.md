@@ -9,7 +9,6 @@
 | email        | vchar     | Not Null, 100, unique     |
 | hashedPassword|vchar     | Not Null, Binary  |
 | profilePhoto | vchar     |                   |
-| hostScore    | int       |                   |
 ***
 
 
@@ -44,9 +43,9 @@
 |-------------|-----------|----------------------|
 | ID          | Int       | Not Null             |
 | Guest       | Int       | Not Null, ref:userId |
+| Score       | Int       | Not Null             |
 | Spot        | Int       | Not Null, ref:spotId |
-| checkIn     | Date      | Not Null             |
-| checkOut    | Date      | Not Null             |
+| content     | vchar     | Not Null          |
 
 
 ## Bonus
@@ -58,6 +57,5 @@
 | ID          | Int       | Not Null, Primary |
 | author      | int       | Not Null, ref: userId |          |
 | recipient   | int       | Not Null, ref: userId |        
-| score       | int       | Not Null          |
 | content     | vchar     | Not Null          |
 ***
